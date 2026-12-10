@@ -1,0 +1,44 @@
+[
+  {
+    "id": "stars50",
+    "kind": "stars",
+    "quantity": 50,
+    "price": "20 ming"
+  },
+  {
+    "id": "premium3",
+    "kind": "premium",
+    "quantity": 3,
+    "price": "170 ming"
+  },
+  {
+    "id": "stars100",
+    "kind": "stars",
+    "quantity": 100,
+    "price": "30 ming"
+  },
+  {
+    "id": "premium6",
+    "kind": "premium",
+    "quantity": 6,
+    "price": "225 ming"
+  },
+  {
+    "id": "stars500",
+    "kind": "stars",
+    "quantity": 500,
+    "price": "120 ming"
+  },
+  {
+    "id": "premium12",
+    "kind": "premium",
+    "quantity": 12,
+    "price": "400 ming"
+  },
+  {
+    "id": "promo1",
+    "kind": "promo",
+    "quantity": 1,
+    "price": 25
+  }
+]
