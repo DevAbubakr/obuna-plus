@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="name">
+  <title id="name">Obuna Plus</title>
+  <defs>
+    <linearGradient id="tile" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#382569"/><stop offset="1" stop-color="#201536"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" x2="0.85" y1="0" y2="1">
+      <stop stop-color="#F0E7FF"/><stop offset=".5" stop-color="#C5A9FF"/><stop offset="1" stop-color="#966DFF"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="16" fill="url(#tile)" stroke="#79659A" stroke-width="1.5"/>
+  <path d="M34 14.3a18.8 18.8 0 1 0 14.6 20.3" fill="none" stroke="url(#band)" stroke-width="8.5" stroke-linecap="round"/>
+  <path d="M48.5 9v15m-7.5-7.5h15" fill="none" stroke="#BDF4D4" stroke-width="5.5" stroke-linecap="round"/>
+</svg>
